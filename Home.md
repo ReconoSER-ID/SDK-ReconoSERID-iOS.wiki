@@ -26,6 +26,24 @@ target 'YourReconoSerApp' do
   ...
 ```
 
+### Pasos para la integración en el proyecto ###
+
+```
+//  AppDelegate.swift
+import UIKit
+import Firebase
+import ReconoSerSDK
+...
+
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        // Override point for customization after application launch.
+        
+        FirebaseApp.configure()
+        ReconoSerSDK.configure(guidAgreement: kGuidConv, dataConv: "XXX")
+        return true
+    }
+```
+
 ## **Metodos** ##
 
 ### Para iniciar los procesos de escaneo ###
