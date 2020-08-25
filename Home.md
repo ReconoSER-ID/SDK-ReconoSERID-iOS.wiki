@@ -39,7 +39,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
         // Override point for customization after application launch.
         
         FirebaseApp.configure()
-        ReconoSerSDK.configure(guidAgreement: kGuidConv, dataConv: "XXX")
+        ReconoSerSDK.configure(guidAgreement: "Tu Guid Convenio aquí", dataConv: "XXX")
         return true
     }
 ```
