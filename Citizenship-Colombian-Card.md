@@ -94,4 +94,4 @@ extension YourViewController: DocumentReaderDelegate {
 
 ![document.jpg](https://bitbucket.org/repo/xXM7XbG/images/836902937-documento.jpg)
 
-[Back](Lector%20Biometric) | [Barcode Reader for Citizenship Card](Lector%20Barcode)
+[Back](Lector%20Biometric) | [Barcode Reader for Citizenship Card](Barcode-Reader)
