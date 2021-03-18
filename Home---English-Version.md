@@ -50,3 +50,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 1. [Biometric Reader](Biometric-Reader)
 2. [Citizenship Colombian Card](Citizenship-Colombian-Card)
 3. [Barcode Reader](Barcode-Reader)
+
+### Services ###.
+
+* [Consult Agreement](Consult-Agreement)
