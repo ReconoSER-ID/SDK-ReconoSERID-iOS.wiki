@@ -81,4 +81,4 @@ extension YourViewController: BarcodeReaderDelegate {
 
 ![barcode.jpg](https://bitbucket.org/repo/xXM7XbG/images/4221311490-barcode.jpg)
 
-[Home](Home)
+[Home](Home---English-Version)
