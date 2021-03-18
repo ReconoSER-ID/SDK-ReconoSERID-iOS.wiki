@@ -112,4 +112,4 @@ extension YourViewController:BiometricReaderDelegate {
 ![Example.jpg](https://bitbucket.org/repo/xXM7XbG/images/225936186-Ejemplo.jpg)
 
 
-[Back](Home) | [Citizen Colombian card reader](Citizenship-Colombian-Card)
+[Back](Home---English-Version) | [Citizen Colombian card reader](Citizenship-Colombian-Card)
