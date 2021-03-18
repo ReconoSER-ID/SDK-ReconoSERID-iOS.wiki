@@ -47,4 +47,4 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ## **Methods** ##
 
 ### To start the scanning processes ###.
-1. Biometric Reader](Biometric Reader%20Biometric)
+1. [Biometric Reader](Biometric Reader%20Biometric)
