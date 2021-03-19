@@ -67,6 +67,6 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 11. [Guardar log error](Guardar%20Log)
 
 ## **Errores** ##
-[Tabla de Errores](https://bitbucket.org/reconoser/sdkandroid/wiki/Codigos_Error)
+[Tabla de Errores](Codigos-Error)
 
 Éxitos!
