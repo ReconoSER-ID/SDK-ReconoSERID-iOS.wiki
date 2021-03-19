@@ -62,4 +62,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Validate Biometrics](Validate-Biometrics)
 * [Request demographic questions](Request-demographic-questions)
 * [Validate demographic questions](Validate-demographic-questions)
+* [Save Document](Save-Document)
 
