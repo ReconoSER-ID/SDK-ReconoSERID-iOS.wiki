@@ -58,4 +58,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Validate OTP](Validate-OTP)
 * [Save Citizen](Save-Citizen)
 * [Citizen Query](Citizen-Query)
+* [Save Biometrics](Save-Biometrics)
 
