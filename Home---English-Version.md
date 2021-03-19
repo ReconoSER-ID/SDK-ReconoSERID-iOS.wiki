@@ -66,4 +66,4 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Save error log](Save-error-log)
 
 ## **Errors** ##
-* [Table of Errors](Consult-Agreement)
+* [Table of Errors](Error-Codes)
