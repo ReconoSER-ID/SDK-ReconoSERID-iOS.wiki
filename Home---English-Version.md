@@ -63,4 +63,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Request demographic questions](Request-demographic-questions)
 * [Validate demographic questions](Validate-demographic-questions)
 * [Save Document](Save-Document)
+* [Save error log](Save-error-log)
 
