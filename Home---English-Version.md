@@ -59,4 +59,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Save Citizen](Save-Citizen)
 * [Citizen Query](Citizen-Query)
 * [Save Biometrics](Save-Biometrics)
+* [Validate Biometrics](Validate-Biometrics)
 
