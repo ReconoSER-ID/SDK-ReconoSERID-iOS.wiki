@@ -65,3 +65,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Save Document](Save-Document)
 * [Save error log](Save-error-log)
 
+## **Errors** ##
+* [Consult Agreement](Consult-Agreement)
