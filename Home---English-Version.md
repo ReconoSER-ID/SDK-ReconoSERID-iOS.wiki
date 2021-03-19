@@ -55,3 +55,4 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 * [Consult Agreement](Consult-Agreement)
 * [Send OTP](Send-OTP)
+* [Validate OTP](Validate-OTP)
