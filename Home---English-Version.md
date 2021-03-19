@@ -57,3 +57,5 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 * [Send OTP](Send-OTP)
 * [Validate OTP](Validate-OTP)
 * [Save Citizen](Save-Citizen)
+* [Citizen Query](Citizen-Query)
+
