@@ -74,7 +74,6 @@ Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  Resultado          | List<Object>  | Objeto que contiene la información de la validación del rostro en las fuentes
 
-```
 
 #### Parámetros Resultado ####
 
