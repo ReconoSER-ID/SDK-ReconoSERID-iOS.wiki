@@ -127,17 +127,17 @@ DataComparisonFace dataComparisonFace = new DataComparisonFace();
 ```
 #!Kotlin
 
-DataComparisonFace dataComparisonFace = DataComparisonFace();
-        dataComparisonFace.guidConvenio(guidConvenio);
-        dataComparisonFace.codigoPais(codigoPais);
-        dataComparisonFace.formato(formato);
-        dataComparisonFace.imagen(imagen);
-        dataComparisonFace.numDocumento(numDocumento);
-        dataComparisonFace.tipoDocumento(tipoDocumento);
+DataValidateFace dataValidateFace = DataValidateFace();
+        dataValidateFace.guidConvenio(guidConvenio);
+        dataValidateFace.codigoPais(codigoPais);
+        dataValidateFace.formato(formato);
+        dataValidateFace.imagen(imagen);
+        dataValidateFace.numDocumento(numDocumento);
+        dataValidateFace.tipoDocumento(tipoDocumento);
 
       
             ServicesOlimpia.getInstance()
-                .getValidationFaceBD(dataComparisonFace, object : CallbackReconoserValidate {
+                .getValidationFaceBD(dataValidateFace, object : CallbackReconoserValidate {
                     override fun onSuccess(respondValidateFace: RespondValidateFace) {
                         // Implementación 
                     }
