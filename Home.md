@@ -64,7 +64,17 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 8. [Solicitar preguntas demográficas](Solicitar%20Preguntas)
 9. [Validar respuestas demográficas](Validar%20Respuestas)
 10. [Guardar documento](Guardar%20Documento)
-11. [Guardar log error](Guardar%20Log)
+11. [Consultar Fuente](Guardar%20Log)
+12. [Solicitud Proceso](Guardar%20Log)
+13. [Obtener Proceso Ciudadano](Obtener%20Proceso%20Ciudadano)
+14. [Finalizar Proceso](Finalizar%20Proceso)
+15. [Guardar Fecha Logeo](Guardar%20Fecha%20Logeo)
+16. [Traer Token](Traer%20Token)
+17. [Guardar Log OCR Documento](Guardar%20Log%20OCR%20Documento)
+18. [Guardar Log Barcode](Guardar%20Log%20Barcode)
+19. [Validar Fuente](Validar%20Fuente)
+20. [Guardar Log Resultados Movil](Guardar%20Log%20Resultados%20Movil)
+21. [Comparar Rostros](Comparar%20Rostros)
 
 ## **Errores** ##
 [Tabla de Errores](Codigos-Error)
