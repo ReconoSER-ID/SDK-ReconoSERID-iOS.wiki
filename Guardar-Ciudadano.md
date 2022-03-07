@@ -30,6 +30,7 @@ Parámetro             | Tipo                  |  Descripción
  procesoConvGuid      | String                |  Identificador del proceso convenio
  asesor               | String                |  Login del asesor
  sede                 | String                |  Código de la sede
+ CodPais              | String                |  Código del pais
 
 # GuardarCiudadano #
 
