@@ -75,7 +75,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 19. [Validar Fuente](Validar%20Fuente)
 20. [Guardar Log Resultados Movil](Guardar%20Log%20Resultados%20Movil)
 21. [Comparar Rostros](CompararRostros)
-22. [Obtener Proceso Ciudadano](Obtener%20Proceso%20Ciudadano)
+
 
 ## **Errores** ##
 [Tabla de Errores](Codigos-Error)
