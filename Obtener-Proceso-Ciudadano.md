@@ -5,7 +5,7 @@ Método para obtener el proceso de un ciudadano que se encuentra en la base de d
 ```
 #!swift
 
-func obtenerProcesoCiudadano(GetCitizenProcessIn: String, datosConv: String, completionHandler: @escaping (ConsultarProceso?, ErrorEntransaccion?) -> ())
+func obteneProcesoCiudadano(guidConv: guidConvenio, TipDoc: TipDoc,  numDoc: numDoc, Telefono: Telefono, Biometría: Biometría, completionHandler: @escaping (ConsultarProceso?, ErrorEntransaccion?) -> ())
 
 ```
 
@@ -40,7 +40,7 @@ let numDoc = "Numero de identification"
 let Telefono = "Telefono"
 let Biometría = "YourGuidConvenio"
 
-ServiciosOlimpia.sharedInstance.consultarConvenio(guidConv: guidConvenio, TipDoc: TipDoc,  numDoc: numDoc, Telefono: Telefono, Biometría: Biometría, completionHandler: {(consultarConvenio, error){
+ServiciosOlimpia.sharedInstance.obteneProcesoCiudadano(guidConv: guidConvenio, TipDoc: TipDoc,  numDoc: numDoc, Telefono: Telefono, Biometría: Biometría, completionHandler: {(consultarConvenio, error){
             self.view.hideLoader()
             
 //Implementación ...
