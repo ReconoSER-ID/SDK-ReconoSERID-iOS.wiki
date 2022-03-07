@@ -74,7 +74,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 18. [Guardar Log Barcode](Guardar%20Log%20Barcode)
 19. [Validar Fuente](Validar%20Fuente)
 20. [Guardar Log Resultados Movil](Guardar%20Log%20Resultados%20Movil)
-21. [Comparar Rostros](Comparar%20Rostros)
+21. [Comparar Rostros](CompararRostros)
 
 ## **Errores** ##
 [Tabla de Errores](Codigos-Error)
