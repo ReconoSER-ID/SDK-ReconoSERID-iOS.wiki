@@ -27,7 +27,7 @@ Parámetro             | Tipo                  |  Descripción
  subTipo              | String                |  Subtipo asociado al tipo de biometria a validar 
 
 # Subtipo #
-![Captura de Pantalla 2019-08-08 a la(s) 2.14.48 p. m..png](https://bitbucket.org/repo/xXM7XbG/images/2543850953-Captura%20de%20Pantalla%202019-08-08%20a%20la%28s%29%202.14.48%20p.%20m..png)
+
 # ValidarBiometria #
 
 Parámetro             | Tipo                  |  Descripción
@@ -35,6 +35,7 @@ Parámetro             | Tipo                  |  Descripción
  esValido             | Bool                  |  Es la aceptación o no de la validación
  score                | String                |  Es el puntaje máximo según la validación
  intentos             | Int                   |  Cantidad de intentos del ciudadano
+ resultado            | String                |  
  respuestaTransaccion | RespuestaTransaccion  |  Respuesta de la transacción  
 
 # RespuestaTransaccion #
