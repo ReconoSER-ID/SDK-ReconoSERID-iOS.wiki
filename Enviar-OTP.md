@@ -13,6 +13,8 @@ func enviarOTP(guidCiu:String, datosOTP:DatosOTP, completionHandler: @escaping (
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
+ guidCiu            | DatosOTP      | SI            | Es el identificador único del ciudadano
+ guidProcess        | DatosOTP      | SI            | Es el identificador único del proceso
  datosOTP           | DatosOTP      | SI            | Objeto Datos OTP
  completionHandler  | Callback      | SI            | Retorna un objeto "EnviarOTP" o un objeto "ErrorEntransaccion"
 
@@ -53,10 +55,11 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ```
 #!swift
 let guidCiudadano = "YourGuidCiudadano"
+let guidProcess = "YourGuidProcess"
 let datosOTP = "YourDatosOTP"
 
-ServiciosOlimpia.sharedInstance.enviarOTP(guidCiu: guidCiudadano, datosOTP: datosOTP, completionHandler: {(enviarOTP, error) in
-            
+ServiciosOlimpia.sharedInstance.enviarOTP(guidCiu: guidCiudadano, guidProcess: guidProcess, datosOTP: datosOTP, completionHandler: {(enviarOTP, error) in
+           
 //Implementación ...
 
 })
