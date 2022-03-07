@@ -21,7 +21,7 @@ Parámetro             | Tipo                 |  Requerido    |  Descripción
 Parámetro             | Tipo                  |  Descripción
 --------------------- | --------------------- | ------------- 
  guidCiu              | String                |  Identificación único del ciudadano
- guidConvenio         | String                |  Identificador único de convenio
+ guidProcess         | String                |  Identificador único de convenio
  idServicio           | String                |  Id del servicio
  subtipo              | String                |  Diferencia el servicio
  valor                | String                |  Datos biométricos
@@ -30,8 +30,6 @@ Parámetro             | Tipo                  |  Descripción
  usuario              | String                |  Usuario que guarda información
  numDoc               | String                |  Numero de identification
  tipoDoc              | String                |  Tipo de identificación
- guidProcesoConvenio  | String                |  Identificador único del proceso del convenio
-
 
 # Subtipo #
 
