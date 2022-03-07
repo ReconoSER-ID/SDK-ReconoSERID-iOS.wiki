@@ -33,7 +33,7 @@ RespuestaTransaccion. | Object             | SI            | Objeto que describe
  let guidConvenio = ""
  let tipologeo = ""
 
-ServiciosOlimpia.sharedInstance. guardarfechalogueo(ciudadanoGuid: guidConvenio, tipologeo: tipologeo, completionHandler: {(consultarConvenio, error) in
+ServiciosOlimpia.sharedInstance.guardarfechalogueo(ciudadanoGuid: guidConvenio, tipologeo: tipologeo, completionHandler: {(consultarConvenio, error) in
      
      self.view.hideLoader()
             
