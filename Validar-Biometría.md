@@ -24,7 +24,7 @@ Parámetro             | Tipo                  |  Descripción
  idServicio           | String                |  Id del servicio
  biometria            | String                |  Datos biométricos
  formato              | String                |  Tipo de formato de imagen
- subTipo.             | String                |  Subtipo asociado al tipo de biometria a validar 
+ subTipo              | String                |  Subtipo asociado al tipo de biometria a validar 
 
 # Subtipo #
 ![Captura de Pantalla 2019-08-08 a la(s) 2.14.48 p. m..png](https://bitbucket.org/repo/xXM7XbG/images/2543850953-Captura%20de%20Pantalla%202019-08-08%20a%20la%28s%29%202.14.48%20p.%20m..png)
