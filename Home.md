@@ -22,7 +22,7 @@ target 'YourReconoSerApp' do
   use_frameworks!
   
   # Pods for YourReconoSerApp
-  pod 'ReconoSer'
+  pod 'ReconoSerSDK'
   ...
 ```
 
