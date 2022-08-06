@@ -5,7 +5,7 @@ Método para finalizar el proceso de un ciudadano que se encuentra en la base de
 ```
 #!swift
 
-func endProcess(guidProcess:String, status: Bool = true, completionHandler: @escaping (RespuestaTransaccion?, ErrorEntransaccion?) -> ()) {
+func endProcess(idProceso:String, status: Bool = true, completionHandler: @escaping (RespuestaTransaccion?, ErrorEntransaccion?) -> ()) {
 
 ```
 
@@ -13,8 +13,8 @@ func endProcess(guidProcess:String, status: Bool = true, completionHandler: @esc
 
 Parámetro               | Tipo          |  Requerido    |  Descripción
 ----------------------- | ------------- | ------------- | -------------
-guidProcess	        | String        | SI            | Guid Process al proceso a finalizar
-status                  | Bool          | SI            | Estado al proceso a finalizar
+idProceso	        | String        | SI            | Id asociado al proceso a finalizar
+status                  | Bool          | SI            | Boolean requerido para finalizar correctamente el proceso, debe ir en true
 completionHandler       | Callback      | SI            | Retorna un Boolean y RespuestaTransaccion
 
 
@@ -32,7 +32,7 @@ RespuestaTransaccion	| Object        | SI            |  Objeto que describe si e
 #!swift
 let guidConvenio = "YourGuidConvenio"
 
-ServiciosOlimpia.sharedInstance.endProcess(guidProcess: guidConvenio, status: Estado, completionHandler: {(RespuestaTransaccion, error) in
+ServiciosOlimpia.sharedInstance.endProcess(idProceso: idProceso, status: Estado, completionHandler: {(RespuestaTransaccion, error) in
             self.view.hideLoader()
             
 //Implementación ...
