@@ -28,8 +28,8 @@ Parámetro             | Tipo                  |  Descripción
  formato              | String                |  Tipo de formato de imagen
  datosAdi             | String                |  Datos adicionales
  usuario              | String                |  Usuario que guarda información
- numDoc               | String                |  Numero de identification
- tipoDoc              | String                |  Tipo de identificación
+ guidConvenio   | String                | Identificador único de convenio 
+ actualizar  | Bool            | default false no se actualiza la biometria. *true: se actualiza la biometria (re enrolamiento) 
 
 # Subtipo #
 
