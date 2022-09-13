@@ -48,5 +48,6 @@ Si estas llamando métodos UI llegaran en el `onActivityResult` y llegaran en:
  Sistema             | R_109     | "No se encuentra el parametro type document"
  Sistema             | R_110     | "No se encuentra el parametro número documento"
  Sistema             | R_111     | "No cumple el minimo o maximo de longitud"
+ Sistema | R_117 | "Error en los datos del Request" 
 
 [Home](https://github.com/ReconoSER-ID/SDK-ReconoSERID-iOS/wiki)

@@ -11,10 +11,32 @@ public func consultSteps(guidAgreementProcess: String, completionHandler: @escap
 
 ## Parámetros ##
 
-| Parámetro              | Tipo   | Requerido | Descripción                                               |
-| ---------------------- | ------ | --------- | --------------------------------------------------------- |
-| guidAgreementProcess   | String | SI        | Identificación único del proceso del convenio             |
-| CallbackConsultarPasos | Object | SI        | Retorna un CheckValidationResponse y RespuestaTransaccion |
+| Parámetro              | Tipo   | Requerido | Descripción                                             |
+| ---------------------- | ------ | --------- | ------------------------------------------------------- |
+| guidAgreementProcess   | String | SI        | Identificación único del proceso del convenio           |
+| CallbackConsultarPasos | Object | SI        | Retorna un CheckValidationResponse y ErrorEntransaccion |
+
+# Parámetros  ErrorEntransaccion #
+
+| Parámetro   | Tipo   | Requerido | Descripción                |
+| ----------- | ------ | --------- | -------------------------- |
+| codigo      | String | SI        | Código del error           |
+| descripcion | String | SI        | Descripción del error      |
+| data        | Object | SI        | Datos en detalle del error |
+
+# Parámetros  ErrorResponse (data) #
+
+| Parámetro | Tipo   | Requerido | Descripción                |
+| --------- | ------ | --------- | -------------------------- |
+| Data      | String | SI        | Datos del error            |
+| Code      | String | SI        | Código del error           |
+| CodeName  | Object | SI        | Nombre del codigo de error |
+
+# Parámetros  DataError (Data) #
+
+| Parámetro | Tipo   | Requerido | Descripción       |
+| --------- | ------ | --------- | ----------------- |
+| Mesage    | String | SI        | Mensaje del error |
 
 # Parámetros ConsultStepsResponse #
 

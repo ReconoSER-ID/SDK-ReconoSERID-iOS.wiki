@@ -14,7 +14,7 @@ public func checkValidation(request: CheckValidationRequest, completionHandler: 
 | Parámetro                   | Tipo   | Requerido | Descripción                                                 |
 | --------------------------- | ------ | --------- | ----------------------------------------------------------- |
 | CheckValidationRequest      | Object | SI        | Objeto asociado a la creación de la solicitud de validación |
-| CallbackConsultarValidación | Object | SI        | Retorna un CheckValidationResponse y RespuestaTransaccion   |
+| CallbackConsultarValidación | Object | SI        | Retorna un CheckValidationResponse y ErrorEntransaccion     |
 
 
 # Parámetros CheckValidationRequest #
@@ -25,6 +25,28 @@ public func checkValidation(request: CheckValidationRequest, completionHandler: 
 | procesoConvenioGuid | String | SI        | Identificador del proceso convenio                           |
 | usuario             | String | SI        | Nombre del asesor que se entregó con las credenciales del convenio |
 | clave               | String | SI        | Clave del asesor que se entregó con las credenciales del convenio |
+
+# Parámetros  ErrorEntransaccion #
+
+| Parámetro   | Tipo   | Requerido | Descripción                |
+| ----------- | ------ | --------- | -------------------------- |
+| codigo      | String | SI        | Código del error           |
+| descripcion | String | SI        | Descripción del error      |
+| data        | Object | SI        | Datos en detalle del error |
+
+# Parámetros  ErrorResponse (data) #
+
+| Parámetro | Tipo   | Requerido | Descripción                |
+| --------- | ------ | --------- | -------------------------- |
+| Data      | String | SI        | Datos del error            |
+| Code      | String | SI        | Código del error           |
+| CodeName  | Object | SI        | Nombre del codigo de error |
+
+# Parámetros  DataError (Data) #
+
+| Parámetro | Tipo   | Requerido | Descripción       |
+| --------- | ------ | --------- | ----------------- |
+| Mesage    | String | SI        | Mensaje del error |
 
 # Parámetros CheckValidationResponse #
 

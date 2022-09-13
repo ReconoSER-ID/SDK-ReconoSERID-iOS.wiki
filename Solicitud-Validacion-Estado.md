@@ -14,7 +14,7 @@ public func validationRequest(request: ValidationRequest, completionHandler: @es
 | Parámetro                   | Tipo   | Requerido | Descripción                                                 |
 | --------------------------- | ------ | --------- | ----------------------------------------------------------- |
 | ValidationRequest           | Object | SI        | Objeto asociado a la creación de la solicitud de validación |
-| CallbackSolicitudValidación | Object | SI        | Retorna un ValidationResponse                               |
+| CallbackSolicitudValidación | Object | SI        | Retorna un ValidationResponse y ErrorEntransaccion          |
 
 
 # Parámetros ValidationRequest #
@@ -47,6 +47,28 @@ public func validationRequest(request: ValidationRequest, completionHandler: @es
 | primerNombre    | String | SI        | Primer nombre del solicitante       |
 | segundoApellido | String | SI        | Segundo apellido del solicitante    |
 | segundoNombre   | String | SI        | Segundo nombre del solicitante      |
+
+# Parámetros  ErrorEntransaccion #
+
+| Parámetro   | Tipo   | Requerido | Descripción                |
+| ----------- | ------ | --------- | -------------------------- |
+| codigo      | String | SI        | Código del error           |
+| descripcion | String | SI        | Descripción del error      |
+| data        | Object | SI        | Datos en detalle del error |
+
+# Parámetros  ErrorResponse (data) #
+
+| Parámetro | Tipo   | Requerido | Descripción                |
+| --------- | ------ | --------- | -------------------------- |
+| Data      | String | SI        | Datos del error            |
+| Code      | String | SI        | Código del error           |
+| CodeName  | Object | SI        | Nombre del codigo de error |
+
+# Parámetros  DataError (Data) #
+
+| Parámetro | Tipo   | Requerido | Descripción       |
+| --------- | ------ | --------- | ----------------- |
+| Mesage    | String | SI        | Mensaje del error |
 
 # Parámetros  ValidationResponse #
 

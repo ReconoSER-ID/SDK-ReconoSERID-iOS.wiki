@@ -14,7 +14,7 @@ public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @
 | Parámetro                   | Tipo   | Requerido | Descripción                                                  |
 | --------------------------- | ------ | --------- | ------------------------------------------------------------ |
 | DocumentRequest             | Object | SI        | Objeto que contiene los datos del almacenamiento del documento |
-| CallbackDocumentoAmbasCaras | Object | SI        | Retorna un DocumentBothSidesResponse y RespuestaTransaccion  |
+| CallbackDocumentoAmbasCaras | Object | SI        | Retorna un DocumentBothSidesResponse y ErrorEntransaccion    |
 
 
 # Parámetros DocumentRequest #
@@ -116,6 +116,28 @@ public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @
 | anvMensaje | String | Mensaje de la validación del Anverso       |
 | revMensaje | String | Mensaje de la validación del Reverso       |
 | esExitosa  | Bool   | Campo donde se confirma si es exitosa o no |
+
+# Parámetros  ErrorEntransaccion #
+
+| Parámetro   | Tipo   | Requerido | Descripción                |
+| ----------- | ------ | --------- | -------------------------- |
+| codigo      | String | SI        | Código del error           |
+| descripcion | String | SI        | Descripción del error      |
+| data        | Object | SI        | Datos en detalle del error |
+
+# Parámetros  ErrorResponse (data) #
+
+| Parámetro | Tipo   | Requerido | Descripción                |
+| --------- | ------ | --------- | -------------------------- |
+| Data      | String | SI        | Datos del error            |
+| Code      | String | SI        | Código del error           |
+| CodeName  | Object | SI        | Nombre del codigo de error |
+
+# Parámetros  DataError (Data) #
+
+| Parámetro | Tipo   | Requerido | Descripción       |
+| --------- | ------ | --------- | ----------------- |
+| Mesage    | String | SI        | Mensaje del error |
 
 ### Ejemplo de implementación ###
 
