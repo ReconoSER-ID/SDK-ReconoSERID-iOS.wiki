@@ -146,56 +146,8 @@ public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @
         let anverso = Anverso(valor: "valor", formato: "formato")
         let reverso = Reverso(valor: "valor", formato: "formato")
         
-        let logOcrAnverso = LogOcrItem(ciudadanoGuid: "ciudadanoGuid",
-                                       numeroDocumento: "numeroDocumento",
-                                       tipoDocumento: "tipoDocumento",
-                                       primerNombre: "primerNombre",
-                                       segundoNombre: "segundoNombre",
-                                       primerApellido: "primerApellido",
-                                       segundoApellido: "segundoApellido",
-                                       sexo: "sexo",
-                                       rh: "rh",
-                                       fechaNacimiento: "fechaNacimiento",
-                                       fechaExpedicionDoc: "fechaExpedicionDoc",
-                                       idAnversoReverso: 0,
-                                       estadoOcr: 0,
-                                       estadoBarcode: 0)
-        
-        let logOcrReverso = LogOcrItem(ciudadanoGuid: "ciudadanoGuid",
-                                       numeroDocumento: "numeroDocumento",
-                                       tipoDocumento: "tipoDocumento",
-                                       primerNombre: "primerNombre",
-                                       segundoNombre: "segundoNombre",
-                                       primerApellido: "primerApellido",
-                                       segundoApellido: "segundoApellido",
-                                       sexo: "sexo",
-                                       rh: "rh",
-                                       fechaNacimiento: "fechaNacimiento",
-                                       fechaExpedicionDoc: "fechaExpedicionDoc",
-                                       idAnversoReverso: 0,
-                                       estadoOcr: 0,
-                                       estadoBarcode: 0)
-        
-        let logBarcodeReader = LogBarcodeReader(id: 0,
-                                                ciudadanoId: 0,
-                                                numeroDocumento: "numeroDocumento",
-                                                primerNombre: "primerNombre",
-                                                segundoNombre: "segundoNombre",
-                                                primerApellido: "primerApellido",
-                                                segundoApellido: "segundoApellido",
-                                                sexo: "sexo",
-                                                rh: "rh",
-                                                fechaNacimiento: "fechaNacimiento",
-                                                fechaExpedicionDoc: "fechaExpedicionDoc",
-                                                biometriaGuid: "biometriaGuid",
-                                                procesoConvenioId: 0,
-                                                provider: 0,
-                                                createdAt: "createdAt",
-                                                updatedAt: "updateAt")
-        
-        let logsOcrBarcode = LogsOcrBarcode(logOcrAnverso: logOcrAnverso, logOcrReverso: logOcrReverso, logBarcodeReader: logBarcodeReader)
-    
-        let request = DocumentRequest(guidProcesoConvenio: "guidProcesoConvenio",
+				if let logsOcrBarcode = documentReaderViewController?.getLogOcrBarcode(biometricsGuid: guidBio) {
+          		let request = DocumentRequest(guidProcesoConvenio: "guidProcesoConvenio",
                                                guidCiu: "guidCiu",
                                                anverso: anverso,
                                                reverso: reverso,
@@ -203,10 +155,12 @@ public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @
                                                usuario: "usuario",
                                                trazabilidad: nil,
                                                logsOcrbarcode: logsOcrBarcode)
-        
-        ServiciosOlimpia.sharedInstance.saveDocumentBothSides(request: request) { response, error in
-            //Implementación
+          
+          		ServiciosOlimpia.sharedInstance.saveDocumentBothSides(request: request) { response, error in
+                  //Implementación
+              }
         }
+        
 ```
 
 [Home](Home)
