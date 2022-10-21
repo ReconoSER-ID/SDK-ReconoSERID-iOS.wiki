@@ -68,8 +68,11 @@ public func consultAgreementProcess(guidAgreementProcess: String, completionHand
 | ejecutarEnMovil     | Bool    | Si la solicitud del ciudadano fue hecha en un dispositivo móvil |
 | estadoProceso       | Integer | Devuelve 1- si es enrolamiento y 2 – si es validación        |
 | finalizado          | Bool    | Si la solicitud ya fue finalizada correctamente arroja un true |
+| estadoForense       | Int     | Devuelve el valor asociado al estado forense (no obligatorio para el flujo) |
 | fechaRegistro       | String  | Fecha de registro de la solicitud                            |
 | fechaFinalizacion   | String  | Fecha de finalización de la solicitud                        |
+| fechaExpedicion     | String  | Fecha de expedición del documento                            |
+| luegarExpedicion    | String  | Lugar de expedición del documento                            |
 | biometrias          | Object  | Biometrias del ciudadano                                     |
 
 # Parámetros Biometria #

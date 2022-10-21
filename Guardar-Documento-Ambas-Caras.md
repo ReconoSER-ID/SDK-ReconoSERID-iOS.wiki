@@ -107,17 +107,82 @@ public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @
 
 # Parámetros  DocumentBothSidesResponse #
 
-| Parámetro  | Tipo   | Descripción                                |
-| ---------- | ------ | ------------------------------------------ |
-| guidBioAnv | String | Identificador del documento Anverso        |
-| guidBioRev | String | Identificador del documento Reverso        |
-| anvExitoso | Bool   | Validación exitosa del Anverso             |
-| revExitoso | Bool   | Validación exitosa del Reverso             |
-| anvMensaje | String | Mensaje de la validación del Anverso       |
-| revMensaje | String | Mensaje de la validación del Reverso       |
-| esExitosa  | Bool   | Campo donde se confirma si es exitosa o no |
+| Parámetro  | Tipo   | Descripción                                                  |
+| ---------- | ------ | ------------------------------------------------------------ |
+| datos      | Object | Objeto que contiene la información resumida del almacenamiento de los documentos |
+| guidBioAnv | String | Identificador del documento Anverso                          |
+| guidBioRev | String | Identificador del documento Reverso                          |
+| anvExitoso | Bool   | Validación exitosa del Anverso                               |
+| revExitoso | Bool   | Validación exitosa del Reverso                               |
+| anvMensaje | String | Mensaje de la validación del Anverso                         |
+| revMensaje | String | Mensaje de la validación del Reverso                         |
+| esExitosa  | Bool   | Campo donde se confirma si es exitosa o no                   |
 
-# Parámetros  ErrorEntransaccion #
+# Parámetros Datos
+
+| Parámetro   | Tipo     | Descripción                                                  |
+| ----------- | -------- | ------------------------------------------------------------ |
+| Data        | Object   | Objeto que contiene la solicitud del ciudadano               |
+| OcrList     | [Object] | Objeto que contiene una información listada del OCR del documento |
+| BarcodeList | [Object] | Objeto que contiene una información listada del Barcode del documento (si lo tiene) |
+| MrzList     | [Object] | Objeto que contiene una información listada del MRZ del documento (si lo tiene) |
+
+# Parámetros Data
+
+| Parámetro          | Tipo    | Descripción                                               |
+| ------------------ | ------- | --------------------------------------------------------- |
+| documentTypeDesc   | String  | Descripción del tipo de documento                         |
+| documentType       | String  | Tipo de documento almacenado ( CC, CE, TI, etc)           |
+| class              | String  | Clase de documento almacenado ( CC, CE, TI, etc)          |
+| subTipo            | String  | Subtipo de documento almacenado                           |
+| numeroDocumento    | String  | Número de documento almacenado del ciudadano              |
+| primerNombre       | String  | Primer nombre del solicitante                             |
+| segundoNombre      | String  | Segundo nombre del solicitante                            |
+| primerApellido     | String  | Primer apellido del solicitante                           |
+| segundoApellido    | String  | Segundo apellido del solicitante                          |
+| nombreCompleto     | String  | Nombre completo del solicitante                           |
+| sexo               | String  | Genero del solicitante                                    |
+| rh                 | String  | RH del solicitante                                        |
+| lugarNacimiento    | String  | Lugar de nacimiento del solicitante                       |
+| isoCode            | String  | Código ISO del documento (sí aplica)                      |
+| mrzCode            | String  | Código MRZ del documento (sí aplica)                      |
+| edad               | Integer | País de referencia del número de teléfono del solicitante |
+| país               | String  | Edad del solicitante                                      |
+| numeroPersonal     | String  | Número personal del solicitante                           |
+| claveElector       | String  | Clave elector del solicitante (sí aplica)                 |
+| ocrNumber          | String  | Número del OCR del documento del solicitante (sí aplica)  |
+| codigoCic          | String  | Código del cliente asociado del ciudadano creado          |
+| numeroEmision      | String  | Número de emisión del la solicitud                        |
+| fechaDeRegistro    | String  | Fecha de registro de la emisión                           |
+| fechaNacimiento    | String  | Fecha de nacimiento del solicitante                       |
+| fechaExpedicionDoc | String  | Fecha de expedición del documento                         |
+| fechaExpiracionDoc | String  | Fecha de expiración del documento (sí aplica)             |
+
+# Parámetros OcrList
+
+| Parámetro    | Tipo   | Descripción                                     |
+| ------------ | ------ | ----------------------------------------------- |
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del OCR                                   |
+
+# Parámetros BarcodeList
+
+| Parámetro    | Tipo   | Descripción                                     |
+| ------------ | ------ | ----------------------------------------------- |
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del BarcodeList                           |
+
+# Parámetros MrzList
+
+| Parámetro    | Tipo   | Descripción                                     |
+| ------------ | ------ | ----------------------------------------------- |
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del MrzList                               |
+
+# Parámetros  ErrorEntransaccion
 
 | Parámetro   | Tipo   | Requerido | Descripción                |
 | ----------- | ------ | --------- | -------------------------- |
