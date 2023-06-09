@@ -75,16 +75,18 @@ public func consultAgreementProcess(guidAgreementProcess: String, completionHand
 | luegarExpedicion    | String  | Lugar de expedición del documento                            |
 | biometrias          | Object  | Biometrias del ciudadano                                     |
 
-# Parámetros Biometria #
+# Parámetros respuestaTransaccion #
+"respuestaTransaccion": {
 
-| Parámetro        | Tipo    | Descripción                                           |
-| ---------------- | ------- | ----------------------------------------------------- |
-| tipo             | String  | Devuelve el tipo de biometría realizada               |
-| fuente           | String  | Devuelve la fuente de la biometría                    |
-| score            | Integer | Puntaje asociado a la comparación de la biometría     |
-| esValido         | Bool    | Si fue correcta la consulta y solicitud del ciudadano |
-| fechaImagen      | String  | Fecha de registro de la imagen                        |
-| fechaComparacion | String  | Fecha de comparación de la imagen con el usuario      |
+        "esExitosa": true,
+
+        "errorEntransaccion": []
+
+    }
+| Parámetro             | Tipo    | Descripción                                           |
+| --------------------- | ------- | ----------------------------------------------------- |
+| esExitosa             | Bool    | Devuelve si es verdadero o falso.                     |
+| errorEntransaccion    | String  | Devuelve la descripción del error                     |
 
 
 
