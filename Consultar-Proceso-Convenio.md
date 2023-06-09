@@ -76,13 +76,7 @@ public func consultAgreementProcess(guidAgreementProcess: String, completionHand
 | biometrias          | Object  | Biometrias del ciudadano                                     |
 
 # Parámetros respuestaTransaccion #
-"respuestaTransaccion": {
 
-        "esExitosa": true,
-
-        "errorEntransaccion": []
-
-    }
 | Parámetro             | Tipo    | Descripción                                           |
 | --------------------- | ------- | ----------------------------------------------------- |
 | esExitosa             | Bool    | Devuelve si es verdadero o falso.                     |
