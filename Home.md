@@ -29,7 +29,6 @@ target 'YourReconoSerApp' do
 ### Pasos para la integración en el proyecto ###
 
 ```
-//  AppDelegate.swift
 import UIKit
 import Firebase
 import ReconoSerSDK
