@@ -209,13 +209,20 @@ Sistema             |827 | Error de validación, Fecha de registro no encontrada
 Sistema             |828 | No fue posible leer la información del documento (Barcode).
 Sistema             |830 | No existe una imagen para validar que corresponda a la persona.
 Sistema             |820 | El documento no supero los filtros de seguridad.
-Sistema             |951 | No tiene más reintentos posibles
-Sistema             |952 | Validación enviada a central forense.
 Sistema             |3000 | El documento capturado corresponde a una fotocopia, reintente nuevamente.
 Sistema             |3001 | Error al validar la calidad del documento.
 Sistema             |5000 | Extensión de archivo no valida
 Sistema             |5001 | No fue posible identificar un rostro en el documento.
 Sistema             |5003 | Ocurrió un error en el módulo de calidad de documento.
+
+
+## **Warning o mensajes de advertencia** ##
+
+ Servicio           | Código    |  Descripción
+------------------- | --------- | ------------- 
+Biometrías          | default   | ¡Lo sentimos! No pudimos procesar tu solicitud, inténtalo nuevamente
+Sistema             |951        | No tiene más reintentos posibles
+Sistema             |952        | Validación enviada a central forense.
 
 
 [Home](https://github.com/ReconoSER-ID/SDK-ReconoSERID-iOS/wiki)
