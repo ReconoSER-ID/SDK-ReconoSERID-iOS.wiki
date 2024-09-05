@@ -63,6 +63,7 @@ Sistema              | 951       | ¡Lo sentimos! No tiene más reintentos posib
  Sistema             | R_110     | "No se encuentra el parametro número documento"
  Sistema             | R_111     | "No cumple el minimo o maximo de longitud"
  Sistema             | R_117     | "¡Lo sentimos! no encontramos información de biometria para tus datos."
+ Sistema             | R_118     | "Ha superado el nùmero màximo de intentos."
 
 #### SOLICITUD VALIDACION ESTADO ####
 
