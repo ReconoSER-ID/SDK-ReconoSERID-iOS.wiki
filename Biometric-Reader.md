@@ -50,7 +50,12 @@ Code | Description
 #!swift
 
 let biometricReader:BiometricReader = BiometricReader()
-biometricReader.getBiometricReaderViewController(guidAgreement: YourGuidAgreement, dataConv: YourDataConv, guidCitizen: YourGuidCitizen, delegate: YourDelegate, imageToCompare: YourImageToCompare, mode: YourMode, completionHandler: {(biometricReaderViewController, error) in
+let biometricsConfiguration = BiometricsConfiguration(numExpresion: 3, //numero de retos
+                                                              numAttempts: 1, //cantidad de intentos por reto
+                                                              time: 10, tiempo por cada reto
+                                                              movements: ["FACE_BLINK", "FACE_MOVE_LEFT", "FACE_SMILING"])
+
+biometricReader.getBiometricReaderViewController(citizenData: dataCitizen, delegate: self, mode: BiometricReaderMode.validate, configuration: biometricsConfiguration, completionHandler: {(biometricReaderViewController, error) in
             
             if (error != nil) {
                 //Implementation in case of error
