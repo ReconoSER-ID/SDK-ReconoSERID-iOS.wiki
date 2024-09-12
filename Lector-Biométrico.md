@@ -50,13 +50,19 @@ Código           | Descripción
 #!swift
 
 let biometricReader:BiometricReader = BiometricReader()
-biometricReader.getBiometricReaderViewController(guidAgreement: YourGuidAgreement, dataConv: YourDataConv, guidCitizen: YourGuidCitizen, delegate: YourDelegate, imageToCompare: YourImageToCompare, mode: YourMode, completionHandler: {(biometricReaderViewController, error) in
+let biometricsConfiguration = BiometricsConfiguration(numExpresion: 3, //numero de retos
+                                                              numAttempts: 1, //cantidad de intentos por reto
+                                                              time: 10, tiempo por cada reto
+                                                              movements: ["FACE_BLINK", "FACE_MOVE_LEFT", "FACE_SMILING"])
+
+biometricReader.getBiometricReaderViewController(citizenData: dataCitizen, delegate: self, mode: BiometricReaderMode.validate, configuration: biometricsConfiguration, completionHandler: {(biometricReaderViewController, error) in
             
             if (error != nil) {
                 //Implementación en caso de error
                 return
             }
             
+            self.biometricReaderViewController = biometricReaderViewController
             biometricReaderViewController?.modalPresentationStyle = .overFullScreen //For iOS 13
             self.present(biometricReaderViewController!, animated:false, completion: nil)
         })
