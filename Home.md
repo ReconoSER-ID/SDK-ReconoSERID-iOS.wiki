@@ -48,10 +48,9 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 En este apartado se podrá customizar el SDK de acuerdo a la colorimetría del desarrollo, los puntos que se pueden customizar son:
 
-- Cambio de coló botone primario y secundario por vista
+- Cambio de color boton primario y secundario por vista
 - Cambio de color de los botones primarios y secundario por vista
 - Cambio de logo por vista
-- Cambio de color de fondo (NO VISTA DE CAMARA, SE MANTIENE FONDO BLANCO)
 - Cambio color de texto mensajes por vista
 - Cambio tamaño de letra de los textos por vista
 
