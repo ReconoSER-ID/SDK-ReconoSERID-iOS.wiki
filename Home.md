@@ -61,7 +61,6 @@ Consideraciones a tener en cuenta:
 
 Implementación y ejemplo:
 ```
-#!Kotlin
 
 
 ```
