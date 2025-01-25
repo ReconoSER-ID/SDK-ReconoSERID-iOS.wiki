@@ -46,18 +46,18 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 ## **Marca Blanca** ##
 
-En este apartado se podrá custodiar el SDK de acuerdo a la colorimetría del desarrollo que actualmente tienen, dentro de la customización que se tiene esta:
+En este apartado se podrá customizar el SDK de acuerdo a la colorimetría del desarrollo, los puntos que se pueden customizar son:
 
-- Botones primario y secundario por vistas
-- Cambio de color de los botones primarios y secundario por vistas
-- Cambio de logo por vistas
+- Cambio de coló botone primario y secundario por vista
+- Cambio de color de los botones primarios y secundario por vista
+- Cambio de logo por vista
 - Cambio de color de fondo (NO VISTA DE CAMARA, SE MANTIENE FONDO BLANCO)
-- Cambio color de texto mensajes por vistas
+- Cambio color de texto mensajes por vista
 - Cambio tamaño de letra de los textos por vista
 
 Consideraciones a tener en cuenta:
-- No se cambia tipo de fuente
-- No se cambia VISTA DE CAMARA, SE MANTIENE FONDO BLANCO tanto en documento como en facial
+- No se permite cambio tipo de fuente
+- No se permite cambio fondo de la VISTA DE CAMARA, se mantiene fondo blanco tanto en documento como en facial
 
 Implementación y ejemplo:
 ```
