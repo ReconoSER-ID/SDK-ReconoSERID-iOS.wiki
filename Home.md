@@ -64,21 +64,21 @@ ReconoSerSDK.customViews(
             params:CustomViewsMoldel(
                 documentScannerView: 
                     CustomDocumentScannerView(
-                    logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                    logo: UIImage(named: "logo"),
                     descriptionLabelTextColor: "#ffff00",
                     timerLabelTextColor: "#00FF00",
                     titleLabelTextColor: "#E81416"),
                 
                 documentTutorialView: 
                     CustomDocumentTutorialView(
-                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        logo: UIImage(named: "logo"),
                         titleLabelTextColor: "#E81416",
                         buttonTextColor: "#ffffff",
                         buttonColor: "#E81416"),
                 
                 documentPreviewView: 
                     CustomDocumentPreviewView(
-                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        logo: UIImage(named: "logo"),
                         titleLabelTextColor: "#E81416",
                         retryButtonTextColor: "#00FF00",
                         retryButtonColor: "#ffff00" ,
@@ -99,7 +99,7 @@ ReconoSerSDK.customViews(
                 
                 biometricReaderView: 
                     CustomBiometricReaderView(
-                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        logo: UIImage(named: "logo"),
                         infoLabelTextColor: "#00FF00",
                         infoLabelTextSize: 10))
         )
