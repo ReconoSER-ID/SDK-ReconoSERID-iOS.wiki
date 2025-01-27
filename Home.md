@@ -60,7 +60,49 @@ Consideraciones a tener en cuenta:
 
 Implementación y ejemplo:
 ```
-
+ReconoSerSDK.customViews(
+            params:CustomViewsMoldel(
+                documentScannerView: 
+                    CustomDocumentScannerView(
+                    logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                    descriptionLabelTextColor: "#ffff00",
+                    timerLabelTextColor: "#00FF00",
+                    titleLabelTextColor: "#E81416"),
+                
+                documentTutorialView: 
+                    CustomDocumentTutorialView(
+                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        titleLabelTextColor: "#E81416",
+                        buttonTextColor: "#ffffff",
+                        buttonColor: "#E81416"),
+                
+                documentPreviewView: 
+                    CustomDocumentPreviewView(
+                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        titleLabelTextColor: "#E81416",
+                        retryButtonTextColor: "#00FF00",
+                        retryButtonColor: "#ffff00" ,
+                        continueButtonTextColor: "#ffffff",
+                        continueButtonColor: "#E81416"),
+                
+                biometricTutorialView: 
+                    CustomBiometricTutorialView(
+                        titleTextColor: "#E81416",
+                        titleTextSize: 10,
+                        requirementsTitleTextColor: "#ffff00",
+                        continueButtonTextColor: "#ffffff",
+                        continueButtonColor: "#E81416"),
+                
+                biometricPreviewView: 
+                    CustomBiometricPreviewView(
+                        titleLabelTextColor: "#E81416"),
+                
+                biometricReaderView: 
+                    CustomBiometricReaderView(
+                        logo: UIUtilities.ImagesHelper.imageFor(name: "scotiabank"),
+                        infoLabelTextColor: "#00FF00",
+                        infoLabelTextSize: 10))
+        )
 
 ```
 
