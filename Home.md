@@ -114,7 +114,7 @@ ReconoSerSDK.customViews(params: CustomViewsMoldel())
 ```
 **el objeto `CustomViewsModel` recibe los siguentes parametros:**
 
->cada vista parametrizable recibe los colores en formato `Hexadecimal` y los logos tipo `UIImage`**
+>cada vista recibe los colores en formato `Hexadecimal` y los logos tipo `UIImage`**
 * documentScannerView `(DocumentScannerView)`: Personalización de la vista del escáner de documentos.
 * documentTutorialView `(DocumentTutorialView)`: Personalización de la vista del tutorial de documentos.
 * documentPreviewView `(DocumentPreviewView)`: Personalización de la vista previa del documento.
