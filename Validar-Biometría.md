@@ -8,8 +8,9 @@ Método que valida la autenticidad de una biometría vs la que esta guardada en 
 func validarBiometria(validarBiometria:ValidarBiometriaIn, completionHandler: @escaping (ValidarBiometria?, ErrorEntransaccion?) -> ())
 
 ```
-
-### **Proximamente nuevo Validar Biometría** ###
+```diff
++ Próximamente nuevo Validar Biometría in red
+```
 
 ```
 #!swift
