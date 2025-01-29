@@ -9,6 +9,13 @@ func validateBiometrics(validateBiometrics:ValidateBiometricsIn, completionHandl
 
 ```
 
+### **Next New Validate Biometrics** ###
+
+```
+#!swift
+
+```
+
 ## Parameters ## Parameter
 
 Parameter | Type | Required | Description
