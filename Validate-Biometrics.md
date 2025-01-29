@@ -16,7 +16,7 @@ func validateBiometrics(validateBiometrics:ValidateBiometricsIn, completionHandl
 
 ```
 
-## Parameters ## Parameter
+## Parameters ##
 
 Parameter | Type | Required | Description
 --------------------- | -------------------- | ------------- | -------------
