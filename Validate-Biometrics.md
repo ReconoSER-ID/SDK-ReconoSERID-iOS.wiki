@@ -8,8 +8,9 @@ Method that validates the authenticity of a biometric against the one stored in 
 func validateBiometrics(validateBiometrics:ValidateBiometricsIn, completionHandler: @escaping (ValidateBiometrics?, ErrorTransaction?) -> ())
 
 ```
-
-### **Next New Validate Biometrics** ###
+```diff
++ Next New Validate Biometrics in red
+```
 
 ```
 #!swift
