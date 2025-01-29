@@ -9,7 +9,7 @@ func validateBiometrics(validateBiometrics:ValidateBiometricsIn, completionHandl
 
 ```
 ```diff
-+ Next New Validate Biometrics in red
+- Next New Validate Biometrics
 ```
 
 ```
