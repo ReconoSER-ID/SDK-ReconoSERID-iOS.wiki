@@ -9,7 +9,7 @@ func validarBiometria(validarBiometria:ValidarBiometriaIn, completionHandler: @e
 
 ```
 ```diff
-+ Próximamente nuevo Validar Biometría in red
+- Próximamente nuevo Validar Biometría
 ```
 
 ```
