@@ -9,6 +9,13 @@ func guardarBiometria(biometria:GuardarBiometriaIn, completionHandler: @escaping
 
 ```
 
+### **Proximamente nuevo Guardar Biometría** ###
+
+```
+#!swift
+
+```
+
 ## Parámetros ##
 
 Parámetro             | Tipo                 |  Requerido    |  Descripción
