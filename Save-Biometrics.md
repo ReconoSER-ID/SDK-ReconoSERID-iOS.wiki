@@ -8,8 +8,9 @@ Method to save a citizen's biometric information.
 func saveBiometrics(biometrics:SaveBiometricsIn, completionHandler: @escaping (SaveBiometrics?, ErrorTransaction?) -> ())
 
 ```
-
-### **Next New Save Biometrics** ###
+```diff
+- Next New Save Biometrics
+```
 
 ```
 #!swift
