@@ -9,6 +9,13 @@ func validarBiometria(validarBiometria:ValidarBiometriaIn, completionHandler: @e
 
 ```
 
+### **Proximamente nuevo Validar Biometría** ###
+
+```
+#!swift
+
+```
+
 ## Parámetros ##
 
 Parámetro             | Tipo                 |  Requerido    |  Descripción
