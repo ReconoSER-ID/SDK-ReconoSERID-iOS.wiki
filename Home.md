@@ -1,4 +1,8 @@
 # **ReconoSerSdk** #
+```diff
+- Nuevas Mejoras...
+- **ReconoSERID SDK**  
+```
 
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
@@ -82,8 +86,10 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ## **Errores** ##
 [Tabla de Errores](Codigos-Error)
 
-# **Proximamente Marca Blanca** 
+```diff
+- Proximamente Marca Blanca
 
+```
 Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
 
 ## **Puntos que se pueden customizar por vista:** 
