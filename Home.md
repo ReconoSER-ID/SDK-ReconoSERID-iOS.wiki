@@ -4,7 +4,7 @@
 - **ReconoSERID SDK**  
 ```
 - [Marca Blanca](Marca%20Blanca)
-- [Caja Negra](Caja%20Negra)
+- [Caja Negra](Caja%20Negra%20y%20Parametrizacion)
 
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
