@@ -30,8 +30,10 @@ Parámetro             | Tipo                  |  Descripción
 --------------------- | --------------------- | ------------- 
  guidCiu              | String                |  Identificación único del ciudadano
  idServicio           | String                |  Id del servicio
- biometria            | String                |  Datos biométricos
- formato              | String                |  Tipo de formato de imagen
+ biometria            | String                |  Primera Imagen
+ formato              | String                |  Tipo de formato de primera imagen
+ biometriaGesto       | String                |  Segunda Imagen 
+ formatoGesto         | String                |  Tipo de formato de segunda imagen
  subTipo              | String                |  Subtipo asociado al tipo de biometria a validar 
 
 # Subtipo #
