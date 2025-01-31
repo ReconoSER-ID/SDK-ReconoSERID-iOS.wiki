@@ -31,8 +31,10 @@ Parámetro             | Tipo                  |  Descripción
  guidProcess         | String                |  Identificador único de convenio
  idServicio           | String                |  Id del servicio
  subtipo              | String                |  Diferencia el servicio
- valor                | String                |  Datos biométricos
- formato              | String                |  Tipo de formato de imagen
+ valor                | String                |  Primera Imagen
+ formato              | String                |  Tipo de formato de primera imagen
+ biometriaGesto       | String                |  Segunda Imagen 
+ formatoGesto         | String                |  Tipo de formato de segunda imagen
  datosAdi             | String                |  Datos adicionales
  usuario              | String                |  Usuario que guarda información
  guidConvenio   | String                | Identificador único de convenio 
