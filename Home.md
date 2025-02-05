@@ -9,10 +9,25 @@
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
 ## **Requerimientos** ##
-
+```diff
 * El SDK se puede implementar en iOS 13+ o superior
-* Xcode 15.2
++ Xcode 15.2
++ Version Anterior 2.1.83
+```
+```diff
+- Nueva version SDK iOS 
+- Xcode 16.2
+- Nueva Version 3.0.0
+```
 * Debe adicionar Firebase a su aplicación, si aun no lo ha hecho por favor revise la [documentación](https://firebase.google.com/docs/ios/setup)
+* Debe adiciona la libreria pod 'WXImageCompress'
+
+```
+  ...
+  # Pods for YourApp
+  pod 'ReconoSerSDK'
+  pod 'WXImageCompress'
+```
 
 ### Pasos para la integración con CocoaPods ###
 
@@ -21,14 +36,14 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 ```
 #!podfile
 # Uncomment the next line to define a global platform for your project
-platform :ios, '12.0'
+platform :ios, '13.0'
 source 'https://github.com/CocoaPods/Specs.git'
 
-target 'YourReconoSerApp' do
+target 'YourApp' do
   # Comment the next line if you don't want to use dynamic frameworks
   use_frameworks!
   
-  # Pods for YourReconoSerApp
+  # Pods for YourApp
   pod 'ReconoSerSDK'
   ...
 ```
