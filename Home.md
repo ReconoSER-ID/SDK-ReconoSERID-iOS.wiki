@@ -23,12 +23,6 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 * Debe adicionar Firebase a su aplicación, si aun no lo ha hecho por favor revise la [documentación](https://firebase.google.com/docs/ios/setup)
 * Debe adiciona la libreria pod 'WXImageCompress'
 
-```
-  ...
-  # Pods for YourApp
-  pod 'ReconoSerSDK'
-  pod 'WXImageCompress'
-```
 
 ### Pasos para la integración con CocoaPods ###
 
@@ -46,6 +40,7 @@ target 'YourApp' do
   
   # Pods for YourApp
   pod 'ReconoSerSDK'
+  pod 'WXImageCompress'
   ...
 ```
 
