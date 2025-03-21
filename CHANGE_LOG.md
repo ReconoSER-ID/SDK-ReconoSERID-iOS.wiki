@@ -2,7 +2,7 @@
 ### *3.0.1 (March 21 2025) Ultima Estable* ###
 *Resolved  conflicts.
 
-### *3.0.70 (February 2025) Ultima Estable* ###
+### *3.0.0 (February 2025) Ultima Estable* ###
 * New design
 * Improved user experience
 * New views
