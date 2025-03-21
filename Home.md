@@ -18,7 +18,7 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 * El SDK se puede implementar en iOS 13+ o superior
 - Nueva version SDK iOS 
 - Xcode 16.2
-- Nueva Version 3.0.0
+- Nueva Version 3.0.1
 ```
 * Debe adicionar Firebase a su aplicación, si aun no lo ha hecho por favor revise la [documentación](https://firebase.google.com/docs/ios/setup)
 * Debe adiciona la libreria pod 'WXImageCompress' y pod 'TensorFlowLiteSwift'
