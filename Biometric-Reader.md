@@ -1,61 +1,52 @@
-## **Biometric Reader** ## **Parameters** ##
+## **Biometric Reader** ##
 
 ## **Parameters** ##
 
 Parameter | Type | Required | Description
 ------------------- | -------------------------- | ------------- | -------------
- guidAgreement | String | SI | Unique agreement identifier
- dataConv | String | SI | Additional data
- guidCitizen | String | SI | Citizen's unique identifier
- delegate | BiometricReaderDelegate | SI | BiometricReaderDelegate
- imageToCompare | UIImage | NO | Image to compare with the current face
- mode | BiometricReaderMode | NO | Read Mode (Validate Biometrics/Save Biometrics)
- completionHandler | Callback | YES | Returns a BiometricReaderViewController and ErrorEntransaction
+ delegate | BiometricReaderDelegate | YES | BiometricReaderDelegate
+ mode | AVCaptureDevice.Position | YES | Read Mode (back/front) 
+ completionHandler | Callback | YES | Returns a BiometricReaderViewController and TransactionError 
 
 ### **BiometricReaderViewController** ###
 
 Controller that allows to recognize a face and take a picture of it.
 
-BiometricReaderMode** ### **BiometricReaderMode** ###
-
-Biometric Mode
-
-Mode | Description         
--------------- | ------------- 
- validate | Validate Biometrics
- save | Save Biometrics
-
-### **ErrorTransaction** ###
+### **TransactionError** ###
 
 Model that stores the code and description of an error.
 
 Parameter | Type | Required | Description
 ------------------- | ------------- | ------------- | -------------
  code | String | SI | Error code
- description | String | SI | Description of the error
+ message | String | SI | Description of the error
 
 ## **Error types** ##
 
 Code | Description         
 ---------------- | ------------- 
- R_101 | Agreement is not active
- R_102 | The agreement does not have this service enabled        
- R_103 | Server error 
- R_105 | Error saving image 
- R_106 | Could not process the image
+ R_109 | The SDK is not configured. 
+ R_101 | The agreement is not active. 
+ R_100 | Could not connect to the server. 
+ R_102 | The service is not enabled. 
+ R_104 | Could not load the image. 
+ R_105 | Could not save the image. 
+ R_106 | Could not process the image. 
+ R_108 | The waiting time has been exceeded. 
+ R_118 | Camera permissions have not been granted. 
+ R_119 | The camera is not available. 
+ R_120 | An error has occurred in the camera. 
+ R_121 | The operation has been canceled by the user. 
+ R_103 | An unknown error has occurred. 
 
 ### **Implementation Example** ###
 
-```
+```swift
 #!swift
 
 let biometricReader:BiometricReader = BiometricReader()
-let biometricsConfiguration = BiometricsConfiguration(numExpresion: 3, //numero de retos
-                                                              numAttempts: 1, //cantidad de intentos por reto
-                                                              time: 10, tiempo por cada reto
-                                                              movements: ["FACE_BLINK", "FACE_MOVE_LEFT", "FACE_SMILING"])
 
-biometricReader.getBiometricReaderViewController(citizenData: dataCitizen, delegate: self, mode: BiometricReaderMode.validate, configuration: biometricsConfiguration, completionHandler: {(biometricReaderViewController, error) in
+biometricReader.getBiometricReaderViewController(delegate: self, mode: .front, completionHandler: {(biometricReaderViewController, error) in
             
             if (error != nil) {
                 //Implementation in case of error
@@ -67,50 +58,31 @@ biometricReader.getBiometricReaderViewController(citizenData: dataCitizen, deleg
         })
 ```
 
-**BiometricReaderDelegate** ### **BiometricReaderDelegate** ###.
+**BiometricReaderDelegate**
 
-Protocol that returns the picture of the face in a UIImage object and a Data.
+Protocol that returns two pictures of the face in a UIImage object.
 
 If an image is sent to compare, it returns the ``CompareFace`` object with the percentage (%) of similarity between the current face and that image.
 
-```
+```swift
 #!swift
 
-func onScanFace(_ image:UIImage?, imageData:Data?, mode:BiometricReaderMode?, result:CompareFace?,
-                    validateBiometrics:ValidateBiometrics?, error:ErrorEntransaction?)
-func onCloseBiometricReader(view:UIViewController)
+func onScanFace(biometric: UIImage?, biometricGesture: UIImage?)
+func onBiometricError(error: TransactionError)
 ```
-### ** ValidateBiometricReader ** #####
-
-Parameter | Type | Description
---------------------- | --------------------- | ------------- 
- isValid | Bool | Is the acceptance or not of the validation.
- score | String | The maximum score according to the validation.
- attempts | Int | Number of attempts of the citizen
- transactionResponse | Transaction Response | Transaction response  
-
-## **CompareRostro** ##
-
-Model that stores the percentage (%) of similarity between the current face and the supplied image to compare.
-
-Parameter | Type | Required | Description
-------------------- | ------------- | ------------- | -------------
- Similarity | Double | SI | Percentage (%) of similarity between the current face and the supplied image to compare.
-
 ### **Implementation Example** ###
 
-```
+```swift
 #!swift
 
 extension YourViewController:BiometricReaderDelegate {
-
-    func onCloseBiometricReader(view: UIViewController) {
-        //Implementation ...
-    }
-
-    { func onScanFace(_ image: UIImage?, imageData: Data?, mode: BiometricReaderMode?, result: CompareFace?, validateBiometrics: ValidateBiometrics?, error: ErrorEntransaction?) { //Implementation... }
-        //Implementation ...
-    }
+  func onScanFace(biometric: UIImage?, biometricGesture: UIImage?) {
+    //Implementation ..
+  }
+    
+  func onBiometricError(error: TransactionError) {
+    //Implementation ..
+  }
 }
 ```
 
