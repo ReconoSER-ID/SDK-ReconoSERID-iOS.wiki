@@ -1,84 +1,72 @@
-## **Barcode reader** ##
-
-## **Parameters** ##
-
-Parameter | Type | Required | Description
-------------------- | ----------------------- | ------------- | -------------
- guidAgreement | String | SI | Unique convention identifier
- dataConv | String | SI | Additional data
- delegate | BarcodeReaderDelegate | SI | BarcodeReaderDelegate | SI | BarcodeReaderDelegate
- completionHandler | Callback | YES | Returns a BarcodeReaderViewController and ErrorEntransaction
-
-BarcodeReaderViewController** ### **BarcodeReaderViewController** ###
-
-Controller that allows scanning the barcode of the document
-
-### **ErrorTransactionErrorEntransaction** ###
-
-Model that stores the code and description of an error.
-
-Parameter | Type | Required | Description
-------------------- | ------------- | ------------- | -------------
- code | String | IF | Error code
- description | String | SI | Description of the error
-
-## **Error types** ##
-
-Code | Description         
----------------- | ------------- 
- R_101 | Agreement is not active
- R_102 | The agreement does not have this service enabled        
- R_103 | Server Error 
-
-R_103 | Server Error ### **Implementation Example** ###
+    
+```diff
+- Proximamente Marca Blanca
+  
 
 ```
-#!swift
+Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
+  
 
-let guidAgreement:String = "Your unique convention identifier".
-let dataConv:String = "Additional data"
+## **Puntos que se pueden customizar:** 
+1. Cambio de color de botones primarios y secundarios.
+  
 
-let barcodeReader:BarcodeReader = BarcodeReader()
-        barcodeReader.getBarcodeReaderViewController(guidAgreement: guidAgreement, dataConv: dataConv, delegate: self, completionHandler: {(barcodeReaderViewController, error) in
-            self.hideLoader()
-            
-            if (error != nil) {
-                //Implementation for error case
-                return
-            }
-            
-            barcodeReaderViewController?.modalPresentationStyle = .overFullScreen //For iOS 13
-            self.present(barcodeReaderViewController!, animated:false, completion: nil)
-        })
+2. Cambio de color del texto de los botones promarios y secundarios.
+  
+
+3. Cambio de color de Textos primarios y secundarios.
+  
+
+4. Cambio de Color de fondo primarios y secundarios.
+  
+
+5. Cambio de color de fondo de los dialogos.
+  
+
+6. Cambio de color primario y secundario del formulario. 
+  
+
+7. Cambio del color de los iconos.
+  
+
+8. Cambio de logo:
+Permite sustituir el logo por una imagen personalizada.
+  
+
+## **Consideraciones a tener en cuenta:** 
+* No se permite el cambio del tipo de fuente: El SDK usa fuentes predeterminadas y no permite modificarlas.
+* No se permite cambiar el fondo de la Vista de Cámara: El fondo de la Vista de Cámara (tanto en documento como en facial) permanecerá blanco en todo momento.
+  
+
+## **Pasos para la implementación:**
+1. importar el SDK
+```swift
+import ReconoSerSDK
 ```
-
-### **BarcodeReaderDelegate** ###
-
-Protocol that returns a String with the result of the PDF417 barcode of the document.
-
+2. al importar el SDK se tiene acceso a los metodos de `BiometricConfiguration` y `DocumentConfiguration` los cuales cuentan con el metodo encadenado `theme` y este recibe un objetedo de tipo `SDKTheme`
+```swift
+BiometricConfiguration().theme(SDKTheme())
+DocumentConfiguration().theme(SDKTheme())
 ```
-#!swift
+**el objeto `SDKTheme` recibe los siguentes parametros:**
+  
+>cada vista recibe los colores en formato `Hexadecimal` diferenciando los colores de modo claro y oscuro con este formato `#FFFFFF-#001F2A` y para la imagenes es un String Path separado por una coma para direncial el logo en modo claro y oscuro. 
 
-func onScanBarcode(result: String)
-func onCloseDocumentReader(view: UIViewController)
-```
-
-### **Implementation example** #####
-
-```
-#!swift
-
-extension YourViewController: BarcodeReaderDelegate {
-    func onCloseDocumentReader(view: UIViewController) {
-        //Implementation ...
-    }
-
-    func onScanBarcode(result: String) {
-        //Implementation ...
-    }
-}
-```
-
-![barcode.jpg](https://bitbucket.org/repo/xXM7XbG/images/4221311490-barcode.jpg)
-
-[Home](Home---English-Version)
+* setPrimaryTextColor(String)
+* setSecondaryTextColor(String)
+* setPrimaryBackgroundColor(String)
+* setSecondaryBackgroundColor(String)
+* setPrimaryButtonColor(String)
+* setSecondaryButtonColor(String)
+* setPrimaryButtonTextColor(String)
+* setSecondaryButtonTextColor(String)
+* setDialogBackgroundColor(String)
+* setFormPrimaryBackgroundColor(String)
+* setFormSecondaryBackgroundColor(String)
+* setIconColor(String)
+* setCompanyLogo(String)
+ 
+>Advertencia:
+>
+> En caso de que alguno de estos valores no se pasen, se utilizará el valor por defecto establecido en el SDK. Además.
+ 
