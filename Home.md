@@ -9,17 +9,28 @@
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
 ## **Requerimientos** ##
+
+
 ```diff
 * El SDK se puede implementar en iOS 13+ o superior
-+ Xcode 15.2
-+ Version Anterior 2.1.83
++ Nueva version SDK iOS 
++ Xcode 16.4
++ Nueva Version 3.1.0
 ```
+
 ```diff
 * El SDK se puede implementar en iOS 13+ o superior
-- Nueva version SDK iOS 
+- Anterior version SDK iOS 
 - Xcode 16.2
-- Nueva Version 3.0.1
+- Anterior Version 3.0.1
 ```
+
+```diff
+* El SDK se puede implementar en iOS 13+ o superior
+- Xcode 15.2
+- Anterior Version 2.1.83
+```
+
 * Debe adicionar Firebase a su aplicación, si aun no lo ha hecho por favor revise la [documentación](https://firebase.google.com/docs/ios/setup)
 * Debe adiciona la libreria pod 'WXImageCompress' y pod 'TensorFlowLiteSwift'
 
@@ -47,20 +58,29 @@ target 'YourApp' do
 
 ### Pasos para la integración en el proyecto ###
 
-```swift
+
 import UIKit
 import Firebase
 import ReconoSerSDK
-...
+
 
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
         
         FirebaseApp.configure()
+```diff
++ Nueva - SDK 3.1.0
+```
+        ReconoSerSDK.shared.configure(guidAgreement: "Tu Guid Convenio aquí", user: "xxxx", password: "yyyy")
+        ReconoSerSDK.shared.configureEnv(environment: .dev)
+```diff
+- Anterior - SDK <3.0.3
+```
         ReconoSerSDK.configure(guidAgreement: "Tu Guid Convenio aquí", dataConv: "XXX")
+        ReconoSerSDK.configureEnv(environment: .dev)
         return true
     }
-```
+
 
 ## **Metodos** ##
 
