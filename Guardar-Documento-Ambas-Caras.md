@@ -1,3 +1,169 @@
+```diff
++ Nuevo guardar documento ambas caras - SDK 3.1.0
+```       
+# Guardar Documento Ambas Caras #
+
+Método para guardar el documento de un ciudadano.
+
+## **Pasos para la implementación:**
+1. importar el SDK
+```swift
+import ReconoSerSDK
+```
+2. al importar el SDK se tiene acceso a la instancia de los servicios de Olimpia y al método de `saveDocumentBothSides` el cual recibe un objeto de tipo `SaveDocumentBothSidesRequest`
+```swift
+ServiciosOlimpia.sharedInstance.documentService.saveDocumentBothSides(request: request)
+```
+
+## **Estructura del Request:**
+**SaveDocumentBothSidesRequest**
+```swift
+    public let agreementGuid: String
+    public let processGuid: String
+    public let citizenGuid: String
+    public let additionalData: String
+    public let front: DocumentMode 
+    public let back: DocumentMode
+    public let user: String
+    public let traceability: Traceability?
+    public let logsOcrBarcode: LogsOcrBarcode?
+    public let specialConfiguration: [String]
+```
+
+**DocumentMode**
+```swift
+    public let value: String
+    public let format: String
+```
+
+**Traceability**
+>Este objeto no es obligatorio para realizar el llamado a `validateBiometric` correctamente.
+```swift
+    public let time: Int
+    public let ip: String
+    public let resolution: String
+    public let browser: String
+    public let cameraResolution: String
+    public let browserVersion: String
+    public let device: String
+    public let userAgent: String
+    public let longitude: String
+    public let latitude: String
+    public let language: String
+    public let city: String
+    public let country: String
+    public let postalCode: String
+    public let subdivision: String
+    public let error: String
+    public let camera: String
+    public let numDoc: String
+    public let processGuid: String
+```
+**LogsOcrBarcode**
+```swift
+    public let logOcrFront: LogOcr
+    public let logOcrBack: LogOcr
+    public let logBarcodeReader: LogBarcodeReader
+```
+**LogOcr**
+```swift
+    public let citizenGuid: String
+    public let processGuid: String
+    public let documentNumber: String
+    public let documentType: String
+    public let firstName: String
+    public let secondName: String
+    public let firstLastName: String
+    public let secondLastName: String
+    public let gender: String
+    public let rh: String
+    public let birthDate: String
+    public let expeditionDate: String
+    public let frontBackId: Int
+    public let ocrState: Int
+    public let barcodeState: Int
+```
+**LogBarcodeReader**
+```swift
+    public let id: Int
+    public let citizenId: Int
+    public let documentNumber: String
+    public let documentTypeId: Int
+    public let firstName: String
+    public let secondName: String
+    public let firstLastName: String
+    public let secondLastName: String
+    public let gender: String
+    public let rh: String
+    public let birthDate: String
+    public let expeditionDate: String
+    public let biometricGuid: String
+    public let processId: Int
+    public let provider: Int
+```
+
+## **Estructura del Response:**
+**SaveDocumentBothSidesResponse**
+```swift
+    public let biometricFrontGuid: String?
+    public let biometricBackGuid: String?
+    public let frontSuccess: Bool?
+    public let backSuccess: Bool?
+    public let frontMessage: String?
+    public let backMessage: String?
+    public let transactionResponse: TransactionResponse?
+```
+**TransactionResponse**
+```swift
+    public let isSuccessful: Bool
+    public let errorInTransaction: [ErrorInTransaction]?
+```
+
+**ErrorInTransaction**
+```swift
+    public let code: String
+    public let description: String
+    public let englishDescription: String?
+```
+
+## **Ejemplo de Implementación:**
+```swift
+let request = SaveDocumentBothSidesRequest(agreementGuid: data.agreementGuid,
+                                                   processGuid: data.processGuid ?? "",
+                                                   citizenGuid: data.citizen.citizenGuid ?? "",
+                                                   additionalData: "CC",
+                                                   front: DocumentMode(value: documentFrontImage, format: "JPG_BASE64"),
+                                                   back: DocumentMode(value: documentBackImage, format: "JPG_BASE64"),
+                                                   user: data.user,
+                                                   traceability: traceability,
+                                                   logsOcrBarcode: nil,
+                                                   specialConfiguration: [])
+        
+        
+        do {
+            let response = try await ServiciosOlimpia.sharedInstance.documentService.saveDocumentBothSides(request: request)
+            
+            if let error = response.error {
+                // implementación
+                return
+            }
+            
+            guard let response = response.data else {
+                // implementación
+                return
+            }
+            
+        } catch {
+            // implementación
+        }
+```
+
+[Home](Home)
+
+```diff
+- Anterior - Guardar Documento Ambas Caras - SDK <3.0.3
+```
+
 # Guardar Documento Ambas Caras #
 
 Método para guardar la información del documento, donde se almacenan ambas caras del documento
