@@ -10,9 +10,9 @@ Parámetros de Configuración
 | Parámetro | Tipo | Default | Descripción |
 | --- | --- | --- | --- |
 | `.theme()` | SDKTheme | Variable | Permite la modificacion del estilo visual del SDK   |
-| `.processTime()` | Int | Variable | Tiempo de duración de la validación  |
-| `.attempts()` | Int | Variable | Numero de intentos para poder realizar una validación exitosa |
-| `.initialTime()` | Int | Variable | Tiempo de espera antes de iniciar |
+| `.processTime()` | Int | 20 | Tiempo de duración de la validación  |
+| `.attempts()` | Int | 3 | Numero de intentos para poder realizar una validación exitosa |
+| `.initialTime()` | Int | 0 | Tiempo de espera antes de iniciar |
 | `.mode()` | DocumentReaderMode, AVCaptureDevice.Position | Variable | Modo de inicio de escaneo|
 | `.enableView()` | String, isEnabled: Bool | Variable | habilita el uso de las vistas auxiliares como tutorial, previsualización, resultado|
 | `.tutorialConfiguration()` | TutorialConfiguration | Variable | Configuración de los textos de la vista de tutorial.|
