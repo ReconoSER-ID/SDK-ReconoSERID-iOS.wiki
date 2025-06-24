@@ -3,7 +3,7 @@
 ```   
 Este apartado describe cómo se realiza el llamado del lector de codigo de barras del SDK.
 
-# **Lector Biométrico** #
+# **Lector Barcode** #
 
 ## **Pasos para la implementación:**
 1. importar el SDK
