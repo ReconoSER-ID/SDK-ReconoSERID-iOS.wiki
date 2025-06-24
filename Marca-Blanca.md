@@ -56,13 +56,12 @@ DocumentConfiguration().theme(SDKTheme())
 
 >Advertencia:
 > 
-> En caso de que alguno de estos valores no se pasen, se utilizará el valor por defecto establecido en el SDK. Además.
+> En caso de que alguno de estos valores no se pasen, se utilizará el valor por defecto establecido en el SDK.
 
 =================================================
 =================================================
 
 ```diff
-****
 - Anterior - Marca Blanca - SDK <3.0.3
 ```
   
@@ -169,3 +168,5 @@ Se puede ajustar el tamaño de la tipografía de los textos en cada vista del SD
                             infoLabelTextSize: 10))
             )
 ``` 
+
+
