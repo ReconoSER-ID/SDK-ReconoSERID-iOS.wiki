@@ -22,7 +22,7 @@ BarcodeConfiguration().startProcess(from: self) { (primera_foto, segunda_foto, e
 Metodo           | Tipo                       |  Requerido    |  Descripción
 ------------------- | -------------------------- | ------------- | -------------
 theme | [SDKTheme](/SDK-iOS/Marca-Blanca) | NO | Configuración de colores y logo del módulo de Biometría.
-initialTime | Int | NO | timepo de espera antes de iniciar el escaneo. 
+initialTime | Int | NO | Tiempo de espera antes de iniciar el escaneo. 
 processTime  | Int| NO | Tiempo de duración de la validación facial.
 closeOption | Bool | NO | Habilita el boton para cerrar la vista
 
