@@ -8,6 +8,9 @@
 
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
+![](https://private-user-images.githubusercontent.com/59934546/458943321-c0937d91-6fe8-4b71-b39e-dfd18d0cdfc7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTA5MzcyNjMsIm5iZiI6MTc1MDkzNjk2MywicGF0aCI6Ii81OTkzNDU0Ni80NTg5NDMzMjEtYzA5MzdkOTEtNmZlOC00YjcxLWIzOWUtZGZkMThkMGNkZmM3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA2MjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNjI2VDExMjI0M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWI1NjQ0MThkMzJmODJiY2E1OWQ3N2M1MmQ4NWM3NjNlZTY5ZjYzZWIzNWNlMWFlZDExODdkMTM1NDlmNmRjY2YmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.l95hNh-aiQS1HCcUL4oVoHy_OHZ88baVzenqpou4Qb8)
+
+
 ## **Requerimientos** ##
 
 
@@ -89,6 +92,8 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 1. [Lector Biométrico](Lector%20Biométrico)
 2. [Lector para Cédula de ciudadania](Lector%20Documento)
 3. [Lector Barcode para Cédula de ciudadania](Lector%20Barcode)
+4. **[Marca Blanca](/SDK-iOS/Marca-Blanca)**
+5. **[Caja Negra y Parametrización](/SDK-iOS/Caja-Negra-y-Parametrización)**
 
 ### Para invocar servicios Olimpia ###
 
