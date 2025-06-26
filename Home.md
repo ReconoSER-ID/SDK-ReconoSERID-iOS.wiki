@@ -92,8 +92,8 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 1. [Lector Biométrico](Lector%20Biométrico)
 2. [Lector para Cédula de ciudadania](Lector%20Documento)
 3. [Lector Barcode para Cédula de ciudadania](Lector%20Barcode)
-4. **[Marca Blanca](/SDK-iOS/Marca-Blanca)**
-5. **[Caja Negra y Parametrización](/SDK-iOS/Caja-Negra-y-Parametrización)**
+4. **[Marca Blanca](Marca%20Blanca)**
+5. **[Caja Negra y Parametrización](Caja%20Negra%20y%20Parametrizacion)**
 
 ### Para invocar servicios Olimpia ###
 
