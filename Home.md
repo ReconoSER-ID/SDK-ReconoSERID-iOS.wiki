@@ -5,6 +5,7 @@
 ```
 - [Marca Blanca](Marca%20Blanca)
 - [Caja Negra y Parametrización](Caja%20Negra%20y%20Parametrizacion)
+- [Accesibilidad Audio]()
 
 SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula de ciudadania. Contiene SDK nativo de iOS, ejemplo de integración y documentación.
 
