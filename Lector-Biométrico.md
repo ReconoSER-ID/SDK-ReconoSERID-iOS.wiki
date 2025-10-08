@@ -1,5 +1,5 @@
 ```diff
-+ Nueva Lector Biométrico - SDK 3.1.0
++ Nueva Lector Biométrico - SDK 3.1.4
 ```      
 Este apartado describe cómo se realiza el llamado de la validación de Biométrica del SDK.
 
