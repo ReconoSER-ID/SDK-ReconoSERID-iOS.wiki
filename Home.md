@@ -14,12 +14,18 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 
 ## **Requerimientos** ##
 
-
 ```diff
 * El SDK se puede implementar en iOS 13+ o superior
 + Nueva version SDK iOS 
-+ Xcode 16.3
-+ Nueva Version 3.1.0
++ Xcode 16.4
++ Nueva Version 3.1.4
+```
+
+```diff
+* El SDK se puede implementar en iOS 13+ o superior
+- Anterior version SDK iOS 
+- Xcode 16.3
+- Anterior Version 3.1.0
 ```
 
 ```diff
