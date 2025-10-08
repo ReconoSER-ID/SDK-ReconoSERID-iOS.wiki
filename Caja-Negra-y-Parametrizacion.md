@@ -1,5 +1,5 @@
 ```diff
-+ Nueva Parametrizacion - SDK 3.1.0
++ Nueva Parametrizacion - SDK 3.1.4
 ```      
 ## Descripción
 Este apartado describe cómo customizar el SDK a través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
