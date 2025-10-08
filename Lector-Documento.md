@@ -1,5 +1,5 @@
 ```diff
-+ Nueva Lector para Cédula de ciudadania - SDK 3.1.0
++ Nueva Lector para Cédula de ciudadania - SDK 3.1.4
 ```        
 Este apartado describe cómo se realiza el llamado del escaneo de Documento del SDK.
 
