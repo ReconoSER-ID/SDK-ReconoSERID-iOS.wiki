@@ -127,7 +127,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
         ReconoSerSDK.shared.configureEnv(environment: .dev)
 
 ```diff
-+ Nueva - SDK 3.1.4
+- Anterior - SDK <3.1.4
 ```
         ReconoSerSDK.shared.configure(guidAgreement: "Tu Guid Convenio aquí", user: "xxxx", password: "yyyy")
         ReconoSerSDK.shared.configureEnv(environment: .dev)
