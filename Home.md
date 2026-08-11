@@ -19,13 +19,20 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 ```diff
 * El SDK se puede implementar en iOS 15+ o superior
 + Nueva version SDK iOS 
-+ Xcode 26.1.1
-+ Nueva Version 3.1.8
++ Xcode 26.6
++ Nueva Version 3.3.0
+```
+
+```diff
+* El SDK se puede implementar en iOS 15+ o superior
+- Anterior version SDK iOS 
+- Xcode 26.1.1
+- Nueva Version 3.1.8
 ```
 
 ```diff
 * El SDK se puede implementar en iOS 13+ o superior
-- Nueva version SDK iOS 
+- Anterior version SDK iOS 
 - Xcode 16.4
 - Nueva Version 3.1.4
 ```
@@ -57,21 +64,48 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 ### Pasos para la integración con CocoaPods ###
 
 * Incluya las siguientes bibliotecas en su Podfile:
-
+```diff
++ Nueva - SDK 3.3.0
 ```
+```diff
 #!podfile
 # Uncomment the next line to define a global platform for your project
-platform :ios, '13.0'
-
-target 'YourApp' do
-  # Comment the next line if you don't want to use dynamic frameworks
+#platform :ios, '15.0'
+ 
+target 'YourReconoSerApp' do
   use_frameworks!
-  
-  # Pods for YourApp
-  pod 'ReconoSerSDK'
-  pod 'WXImageCompress'
-  pod 'TensorFlowLiteSwift'
-  ...
+# Pods for YourReconoSerApp
+
+   pod 'ReconoSerSDK'
+   pod 'lottie-ios'
+   pod "MarkdownView"
+   pod 'SwiftyJSON'
+   pod 'Alamofire'
+   pod 'ffmpeg-kit-ios'
+   pod 'TensorFlowLiteSwift'
+
+post_install do |installer|
+   excluded_from_distribution = [
+     'TensorFlowLiteSwift',
+     'TensorFlowLiteC',
+     'TensorFlowLiteSwift_Core',
+     'Core'
+   ]
+ 
+  installer.generated_projects.each do |project|
+     project.targets.each do |target|
+       target.build_configurations.each do |config|
+         config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '14.0'
+         unless excluded_from_distribution.include?(target.name)
+           config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+         else
+           config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'NO'
+         end
+       end
+     end
+   end
+end
+
 ```
 
 ### Pasos para la integración en el proyecto ###
@@ -86,6 +120,12 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
         // Override point for customization after application launch.
         
         FirebaseApp.configure()
+```diff
++ Nueva - SDK 3.3.0
+```
+        ReconoSerSDK.shared.configure(guidAgreement: "Tu Guid Convenio aquí")
+        ReconoSerSDK.shared.configureEnv(environment: .dev)
+
 ```diff
 + Nueva - SDK 3.1.4
 ```
