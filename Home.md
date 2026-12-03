@@ -19,7 +19,7 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 * El SDK se puede implementar en iOS 15+ o superior
 + Nueva version SDK iOS 
 + Xcode 26.6
-+ Nueva Version 3.3.11
++ Nueva Version 3.3.12
 ```
 
 ```diff
@@ -71,7 +71,7 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 
 * Incluya las siguientes bibliotecas en su Podfile:
 ```diff
-+ Nueva - SDK 3.3.11
++ Nueva - SDK 3.3.12
 ```
 ```diff
 #!podfile
@@ -127,7 +127,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
         
         FirebaseApp.configure()
 ```diff
-+ Nueva - SDK 3.3.0
++ Nueva - SDK 3.3.12
 ```
         ReconoSerSDK.shared.configure(guidAgreement: "Tu Guid Convenio aquí")
         ReconoSerSDK.shared.configureEnv(environment: .dev)
