@@ -74,42 +74,63 @@ SDK para reconocimiento facial y escaneo en modo Anverso y Reverso para cédula 
 + Nueva - SDK 3.3.12
 ```
 ```diff
-#!podfile
-# Uncomment the next line to define a global platform for your project
-#platform :ios, '15.0'
- 
 target 'YourReconoSerApp' do
   use_frameworks!
+  
 # Pods for YourReconoSerApp
-
-   pod 'ReconoSerSDK'
+	 pod 'ReconoSerSDK'
    pod 'lottie-ios'
-   pod "MarkdownView"
+   pod 'MarkdownView'
    pod 'SwiftyJSON'
    pod 'Alamofire'
    pod 'ffmpeg-kit-ios'
    pod 'TensorFlowLiteSwift'
+   pod 'PocketSVG'
+   
+	post_install do |installer|
+  begin
+    reconoser_bundle = File.join(__dir__, 'Pods/ReconoSerSDK/ReconoSerSDK.bundle')
+    Dir.glob(File.join(__dir__, 'Pods/ReconoSerSDK/ReconoSerSDK.xcframework/*/ReconoSerSDK.framework')).each do |framework_path|
+      destination = File.join(framework_path, 'ReconoSerSDK.bundle')
+      FileUtils.rm_rf(destination)
+      FileUtils.cp_r(reconoser_bundle, destination)
+    end
 
-post_install do |installer|
-   excluded_from_distribution = [
-     'TensorFlowLiteSwift',
-     'TensorFlowLiteC',
-     'TensorFlowLiteSwift_Core',
-     'Core'
-   ]
- 
+    Dir.glob(File.join(__dir__, 'Pods/ReconoSerSDK/**/*.swiftinterface')).each do |interface_path|
+      interface = File.read(interface_path)
+      patched_interface = interface.gsub(/\bReconoSerSDK\./, '')
+      File.write(interface_path, patched_interface) if patched_interface != interface
+    end
+  rescue => e
+    puts "[ReconoSerSDK patch] ERROR: #{e.class} #{e.message}"
+    puts e.backtrace.first(10).join("\n")
+  end
+
+  excluded_from_distribution = [
+    'TensorFlowLiteSwift',
+    'TensorFlowLiteC',
+    'TensorFlowLiteSwift_Core',
+    'Core'
+  ]
+
   installer.generated_projects.each do |project|
-     project.targets.each do |target|
-       target.build_configurations.each do |config|
-         config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '14.0'
-         unless excluded_from_distribution.include?(target.name)
-           config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
-         else
-           config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'NO'
-         end
-       end
-     end
-   end
+    project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+        config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] =
+          excluded_from_distribution.include?(target.name) ? 'NO' : 'YES'
+      end
+    end
+  end
+
+  installer.aggregate_targets.map(&:user_project).compact.uniq.each do |project|
+    project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+      end
+    end
+    project.save
+  end
 end
 
 ```
