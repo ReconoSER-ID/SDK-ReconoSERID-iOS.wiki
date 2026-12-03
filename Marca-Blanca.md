@@ -1,6 +1,6 @@
 
 ```diff
-+ Nueva Marca Blanca - SDK 3.1.4
++ Nueva Marca Blanca - SDK 3.1.4+
 ```
 Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
 
