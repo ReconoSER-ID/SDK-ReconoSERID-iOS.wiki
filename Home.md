@@ -134,6 +134,44 @@ target 'YourReconoSerApp' do
 end
 
 ```
+### Dependencias
+
+Estas son las dependencias del SDK por favor revisar si en su proyecto cuenta con alguna de ellas y asegurarse que estas estén mínimo en las siguientes versiones:
+
+**Directas (podspec):**
+
+- GoogleMLKit/FaceDetection (9.0.0)
+- GoogleMLKit/TextRecognition (9.0.0)
+- GoogleMLKit/BarcodeScanning (9.0.0)
+- GoogleMLKit/ObjectDetection (9.0.0)
+- ZXingObjC (3.6.9)
+- Alamofire (5.12.0)
+- WXImageCompress (0.1.3)
+- TensorFlowLiteSwift (2.17.0)
+- lottie-ios (4.4.3)
+- ffmpeg-kit-ios (6.0.0)
+- PocketSVG (2.7.3)
+
+**Transitivas:**
+
+- MLKitCommon (14.0.0)
+- MLKitVision (10.0.0)
+- MLKitBarcodeScanning (8.0.0)
+- MLKitFaceDetection (8.0.0)
+- MLKitObjectDetection (8.0.0)
+- MLKitObjectDetectionCommon (10.0.0)
+- MLKitImageLabelingCommon (10.0.0)
+- MLKitVisionKit (11.0.0)
+- MLKitTextRecognition (7.0.0)
+- MLKitTextRecognitionCommon (6.0.0)
+- MLImage (1.0.0-beta8)
+- GoogleDataTransport (10.1.1)
+- GoogleUtilities (8.1.3)
+- GoogleToolboxForMac (4.2.1)
+- GTMSessionFetcher (3.5.0)
+- nanopb (3.30910.0)
+- PromisesObjC (2.4.1)
+- TensorFlowLiteC (2.17.0)
 
 ### Pasos para la integración en el proyecto ###
 
